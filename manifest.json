@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Zydon Omnichannel Chat",
+  "version": "1.0",
+  "description": "Chat de WhatsApp embutido no Zydon",
+  "permissions": ["sidePanel", "storage"],
+  "host_permissions": ["https://*.zydon.com.br/*", "https://*.supabase.co/*"],
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "action": {
+    "default_title": "Abrir Chat Zydon"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}

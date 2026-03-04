@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; padding: 15px; background: #f0f2f5; }
+       .header { border-bottom: 2px solid #25D366; padding-bottom: 10px; margin-bottom: 15px; }
+       .stats { font-size: 12px; color: #666; margin-bottom: 15px; }
+       .card { background: white; padding: 12px; border-radius: 8px; margin-bottom: 10px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); border-left: 4px solid #007bff; }
+       .card strong { display: block; font-size: 14px; }
+       .card p { margin: 5px 0; font-size: 13px; color: #444; }
+       .badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; color: white; }
+       .btn { width: 100%; padding: 12px; background: #25D366; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h3 style="margin:0">Painel de Positivação</h3>
+    </div>
+    <div class="stats">
+        Taxa de Positivação: <span id="taxa-pos">Calculando...</span>
+    </div>
+
+    <div id="lista-clientes">
+        <p style="font-size: 12px; color: #999;">Buscando dados no Supabase...</p>
+    </div>
+
+    <button class="btn">Gerar Cotação Zydon</button>
+
+    <script src="sidepanel.js"></script>
+</body>
+</html>
